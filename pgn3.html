@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario Luis Miguel</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      padding: 20px;
+    }
+    form {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 600px;
+      margin: auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+    }
+    .pregunta {
+      margin-bottom: 15px;
+    }
+    label {
+      display: block;
+      margin: 5px 0;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 8px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background-color: #28a745;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      width: 100%;
+      font-size: 16px;
+    }
+    button:hover {
+      background-color: #218838;
+    }
+  </style>
+</head>
+<body>
+
+<form id="formulario">
+  <h2>Formulario: Luis Miguel</h2>
+
+  <div class="pregunta">
+    <label>Nombre:</label>
+    <input type="text" name="nombre" required>
+  </div>
+
+  <div class="pregunta">
+    <label>Grupo:</label>
+    <input type="text" name="grupo" required>
+  </div>
+
+  <div class="pregunta">
+    <label>Fecha:</label>
+    <input type="date" name="fecha" required>
+  </div>
+
+  <div class="pregunta">
+    <p>1. ¿Cuál es el nombre completo?</p>
+    <label><input type="radio" name="p1" required> Luis Miguel Hernández</label>
+    <label><input type="radio" name="p1"> Luis Miguel Gallego Basteri</label>
+    <label><input type="radio" name="p1"> Miguel Luis Basteri</label>
+    <label><input type="radio" name="p1"> Luis Basteri Gallego</label>
+  </div>
+
+  <div class="pregunta">
+    <p>2. ¿Dónde nació?</p>
+    <label><input type="radio" name="p2" required> México</label>
+    <label><input type="radio" name="p2"> España</label>
+    <label><input type="radio" name="p2"> San Juan, Puerto Rico</label>
+    <label><input type="radio" name="p2"> Argentina</label>
+  </div>
+
+  <div class="pregunta">
+    <p>3. ¿Cuál es su apodo?</p>
+    <label><input type="radio" name="p3" required> El Rey del Pop</label>
+    <label><input type="radio" name="p3"> El Sol de México</label>
+    <label><input type="radio" name="p3"> El Príncipe de la Canción</label>
+    <label><input type="radio" name="p3"> El Ídolo Latino</label>
+  </div>
+
+  <div class="pregunta">
+    <p>4. ¿Qué género ayudó a popularizar?</p>
+    <label><input type="radio" name="p4" required> Rock</label>
+    <label><input type="radio" name="p4"> Reggaetón</label>
+    <label><input type="radio" name="p4"> Bolero</label>
+    <label><input type="radio" name="p4"> Electrónica</label>
+  </div>
+
+  <div class="pregunta">
+    <p>5. ¿En qué plataforma se transmitió su serie?</p>
+    <label><input type="radio" name="p5" required> YouTube</label>
+    <label><input type="radio" name="p5"> Disney+</label>
+    <label><input type="radio" name="p5"> Amazon Prime</label>
+    <label><input type="radio" name="p5"> Netflix</label>
+  </div>
+
+  <div class="pregunta">
+    <p>6. Escribe dos canciones:</p>
+    <input type="text" name="p6" required>
+  </div>
+
+  <div class="pregunta">
+    <p>7. ¿En qué año nació?</p>
+    <input type="number" name="p7" required>
+  </div>
+
+  <div class="pregunta">
+    <p>8. Menciona un aspecto importante de su vida:</p>
+    <textarea name="p8" required></textarea>
+  </div>
+
+  <div class="pregunta">
+    <p>9. Luis Miguel nació en México.</p>
+    <label><input type="radio" name="p9" required> Verdadero</label>
+    <label><input type="radio" name="p9"> Falso</label>
+  </div>
+
+  <div class="pregunta">
+    <p>10. Es conocido como “El Sol de México”.</p>
+    <label><input type="radio" name="p10" required> Verdadero</label>
+    <label><input type="radio" name="p10"> Falso</label>
+  </div>
+
+  <div class="pregunta">
+    <p>11. Ha ganado premios Grammy.</p>
+    <label><input type="radio" name="p11" required> Verdadero</label>
+    <label><input type="radio" name="p11"> Falso</label>
+  </div>
+
+  <div class="pregunta">
+    <p>12. ¿Por qué es importante como artista?</p>
+    <textarea name="p12" required></textarea>
+  </div>
+
+  <button type="submit">Enviar</button>
+</form>
+
+<script>
+  document.getElementById("formulario").addEventListener("submit", function(e) {
+    e.preventDefault();
+    alert("¡Formulario enviado correctamente!");
+    this.reset();
+  });
+</script>
+
+
+<audio controls autoplay>
+<source src="audio.mp3.mpeg" type="audio/mpeg">
+</audio>
+
+
+<a href="index.html">ir al inicio pagina 1</a>
+
+</body>
+</html>
